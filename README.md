@@ -8,9 +8,9 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 
 | Métrica | Valor |
 |---|---|
-| Commits | **2,075** |
+| Commits | **2,083** |
 | Días con actividad | 184 |
-| Líneas modificadas (sin merges) | +195,532 / -35,997 |
+| Líneas modificadas (sin merges) | +200,756 / -36,034 |
 | Periodo | Mar – Dic 2026 |
 
 ## Proyectos
@@ -18,15 +18,15 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 | Empresa | Proyecto | Commits |
 |---|---|---|
 | Elogia | Plataforma SaaS de cumplimiento tributario (SIRE / SUNAT, Perú): registros de compras y ventas, declaraciones, comparaciones, detracciones y reportes | 1,263 |
-| IDS Latam | Plataforma de gestión de servicios empresariales: salud ocupacional, flota vehicular, credenciales y control documental | 812 |
+| IDS Latam | Plataforma de gestión de servicios empresariales: salud ocupacional, flota vehicular, credenciales y control documental | 820 |
 
 ## Por área
 
 | Área | Commits |
 |---|---|
 | microservicio backend | 858 |
-| frontend | 622 |
-| backend | 466 |
+| frontend | 624 |
+| backend | 472 |
 | infraestructura y base de datos | 63 |
 | función serverless | 40 |
 | documentación y procesos | 26 |
@@ -35,9 +35,9 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 
 | Tipo | Commits |
 |---|---|
-| `merge` | 742 |
-| `fix` | 586 |
-| `feat` | 508 |
+| `merge` | 743 |
+| `fix` | 589 |
+| `feat` | 512 |
 | `docs` | 71 |
 | `refactor` | 66 |
 | `chore` | 60 |
@@ -52,14 +52,14 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 | Tecnología | Archivos |
 |---|---|
 | Java | 1,645 |
-| C# | 1,388 |
-| TypeScript | 855 |
+| C# | 1,396 |
+| TypeScript | 867 |
 | JavaScript | 374 |
-| Markdown | 345 |
+| Markdown | 349 |
 | Vue | 302 |
 | Python | 104 |
 | YAML | 102 |
-| SQL | 71 |
+| SQL | 72 |
 | JSON | 52 |
 | XML | 22 |
 | CSS | 14 |
@@ -79,7 +79,7 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 | Set 2026 | 310 | ██████████████████████ |
 | Oct 2026 | 326 | ███████████████████████ |
 | Nov 2026 | 432 | ██████████████████████████████ |
-| Dic 2026 | 223 | ███████████████ |
+| Dic 2026 | 231 | ████████████████ |
 
 ## Tecnologías y prácticas
 
