@@ -8,9 +8,9 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 
 | Métrica | Valor |
 |---|---|
-| Commits | **1,360** |
-| Días con actividad | 172 |
-| Líneas modificadas (sin merges) | +142,578 / -22,526 |
+| Commits | **2,042** |
+| Días con actividad | 184 |
+| Líneas modificadas (sin merges) | +185,216 / -35,254 |
 | Periodo | Mar – Dic 2026 |
 
 ## Proyectos
@@ -18,15 +18,15 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 | Empresa | Proyecto | Commits |
 |---|---|---|
 | Elogia | Plataforma SaaS de cumplimiento tributario (SIRE / SUNAT, Perú): registros de compras y ventas, declaraciones, comparaciones, detracciones y reportes | 1,239 |
-| IDS Latam | Plataforma de gestión de servicios empresariales: salud ocupacional, flota vehicular, credenciales y control documental | 121 |
+| IDS Latam | Plataforma de gestión de servicios empresariales: salud ocupacional, flota vehicular, credenciales y control documental | 803 |
 
 ## Por área
 
 | Área | Commits |
 |---|---|
 | microservicio backend | 847 |
-| frontend | 322 |
-| backend | 68 |
+| frontend | 612 |
+| backend | 460 |
 | infraestructura y base de datos | 57 |
 | función serverless | 40 |
 | documentación y procesos | 26 |
@@ -35,14 +35,16 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 
 | Tipo | Commits |
 |---|---|
-| `merge` | 611 |
-| `fix` | 350 |
-| `feat` | 325 |
-| `docs` | 25 |
-| `chore` | 18 |
-| `test` | 16 |
-| `refactor` | 9 |
-| `revert` | 5 |
+| `merge` | 729 |
+| `fix` | 583 |
+| `feat` | 494 |
+| `docs` | 71 |
+| `refactor` | 65 |
+| `chore` | 60 |
+| `test` | 17 |
+| `revert` | 12 |
+| `perf` | 5 |
+| `style` | 5 |
 | `ci` | 1 |
 
 ## Stack (archivos tocados)
@@ -50,32 +52,34 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 | Tecnología | Archivos |
 |---|---|
 | Java | 1,558 |
-| JavaScript | 346 |
+| C# | 1,352 |
+| TypeScript | 839 |
+| JavaScript | 347 |
+| Markdown | 341 |
 | Vue | 294 |
-| C# | 234 |
-| Markdown | 170 |
-| TypeScript | 150 |
-| Python | 100 |
+| Python | 101 |
 | YAML | 99 |
-| SQL | 49 |
-| JSON | 38 |
-| XML | 17 |
+| SQL | 60 |
+| JSON | 48 |
+| XML | 22 |
+| CSS | 14 |
 | Shell | 13 |
+| HTML | 1 |
 
 ## Actividad mensual
 
 | Mes | Commits | |
 |---|---|---|
-| Mar 2026 | 40 | █████ |
-| Abr 2026 | 120 | ████████████████ |
-| May 2026 | 110 | ███████████████ |
-| Jun 2026 | 178 | ████████████████████████ |
-| Jul 2026 | 183 | ████████████████████████ |
-| Ago 2026 | 144 | ███████████████████ |
-| Set 2026 | 214 | █████████████████████████████ |
-| Oct 2026 | 112 | ███████████████ |
-| Nov 2026 | 225 | ██████████████████████████████ |
-| Dic 2026 | 34 | █████ |
+| Mar 2026 | 40 | ███ |
+| Abr 2026 | 120 | ████████ |
+| May 2026 | 110 | ████████ |
+| Jun 2026 | 178 | ████████████ |
+| Jul 2026 | 183 | █████████████ |
+| Ago 2026 | 153 | ███████████ |
+| Set 2026 | 310 | ██████████████████████ |
+| Oct 2026 | 322 | ███████████████████████ |
+| Nov 2026 | 428 | ██████████████████████████████ |
+| Dic 2026 | 198 | ██████████████ |
 
 ## Tecnologías y prácticas
 
