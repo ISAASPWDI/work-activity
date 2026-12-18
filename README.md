@@ -8,9 +8,9 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 
 | Métrica | Valor |
 |---|---|
-| Commits | **2,113** |
-| Días con actividad | 185 |
-| Líneas modificadas (sin merges) | +205,350 / -36,939 |
+| Commits | **2,138** |
+| Días con actividad | 186 |
+| Líneas modificadas (sin merges) | +212,888 / -37,895 |
 | Periodo | Mar – Dic 2026 |
 
 ## Proyectos
@@ -18,15 +18,15 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 | Empresa | Proyecto | Commits |
 |---|---|---|
 | Elogia | Plataforma SaaS de cumplimiento tributario (SIRE / SUNAT, Perú): registros de compras y ventas, declaraciones, comparaciones, detracciones y reportes | 1,263 |
-| IDS Latam | Plataforma de gestión de servicios empresariales: salud ocupacional, flota vehicular, credenciales y control documental | 850 |
+| IDS Latam | Plataforma de gestión de servicios empresariales: salud ocupacional, flota vehicular, credenciales y control documental | 875 |
 
 ## Por área
 
 | Área | Commits |
 |---|---|
 | microservicio backend | 858 |
-| frontend | 632 |
-| backend | 494 |
+| frontend | 643 |
+| backend | 508 |
 | infraestructura y base de datos | 63 |
 | función serverless | 40 |
 | documentación y procesos | 26 |
@@ -35,10 +35,10 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 
 | Tipo | Commits |
 |---|---|
-| `merge` | 745 |
-| `fix` | 591 |
-| `feat` | 528 |
-| `refactor` | 72 |
+| `merge` | 750 |
+| `fix` | 595 |
+| `feat` | 540 |
+| `refactor` | 76 |
 | `docs` | 71 |
 | `chore` | 61 |
 | `test` | 17 |
@@ -52,16 +52,16 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 | Tecnología | Archivos |
 |---|---|
 | Java | 1,645 |
-| C# | 1,502 |
-| TypeScript | 896 |
-| JavaScript | 375 |
-| Markdown | 353 |
+| C# | 1,574 |
+| TypeScript | 944 |
+| JavaScript | 376 |
+| Markdown | 359 |
 | Vue | 302 |
 | Python | 104 |
 | YAML | 102 |
-| SQL | 72 |
-| JSON | 54 |
-| XML | 22 |
+| SQL | 74 |
+| JSON | 56 |
+| XML | 24 |
 | CSS | 14 |
 | Shell | 13 |
 | HTML | 1 |
@@ -79,7 +79,7 @@ Registro público de mi trabajo como desarrollador full-stack en proyectos **pri
 | Set 2026 | 310 | ██████████████████████ |
 | Oct 2026 | 326 | ███████████████████████ |
 | Nov 2026 | 432 | ██████████████████████████████ |
-| Dic 2026 | 261 | ██████████████████ |
+| Dic 2026 | 286 | ████████████████████ |
 
 ## Tecnologías y prácticas
 
